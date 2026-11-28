@@ -1,0 +1,8 @@
+interface:
+  display_name: "项目文档"
+  short_description: "按模块建立和维护项目文档，自动找出过时、缺失的文档"
+  brand_color: "#2563EB"
+  default_prompt: "使用 $project-docs 为这个功能写文档。"
+
+policy:
+  allow_implicit_invocation: true

@@ -4,13 +4,13 @@
 
 ## 当前内容
 
-- [handoff-documenter](./handoff-documenter/)（交接文档）：功能或项目写完后生成交接文档，让接手的人不用问原作者，只看文档和代码就能维护。
+- [project-docs](./project-docs/)（项目文档）：按业务模块为项目建立和维护文档，让新人和其他模块的开发不用问人就能看懂功能逻辑；附带检查脚本，按 SVN / Git 提交找出过时、缺失的文档。
 
 ## 使用方式
 
 把 Skill 目录复制到代码助手的 Skills 目录中（各工具的位置见 Skill 自己的 README）。
 
-不使用 Skill 时，也可以直接复制 [handoff-documenter/prompt.md](./handoff-documenter/prompt.md) 里的提示词。
+不使用 Skill 时，也可以直接复制 [project-docs/prompt.md](./project-docs/prompt.md) 里的提示词。
 
 ## 许可
 
