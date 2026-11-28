@@ -14,4 +14,4 @@
 
 ## 许可
 
-本仓库使用 PolyForm Noncommercial 1.0.0，允许非商业使用；商业使用需要版权方另行书面许可，完整条款见 [LICENSE](./LICENSE)。
+本仓库使用 [Apache License 2.0](./LICENSE)，可以自由使用、修改和分发（包括商业用途），需保留版权和许可声明。

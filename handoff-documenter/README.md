@@ -37,4 +37,4 @@
 
 ## License
 
-使用仓库根目录的 PolyForm Noncommercial 1.0.0 许可，商业使用需要另行书面许可，详见 [LICENSE](../LICENSE)。
+使用仓库根目录的 Apache License 2.0，详见 [LICENSE](../LICENSE)。
