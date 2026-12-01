@@ -433,6 +433,7 @@ def run_rules(rules, repos, repo_paths, default_repo):
     for rule in rules:
         regex = re.compile(rule["正则"])
         repo_names = [rule.get("仓库", default_repo)] if rule.get("仓库") else list(repo_paths)
+        excludes = as_list(rule.get("排除", []))
         hits = []
         for name in repo_names:
             root = repo_paths.get(name)
@@ -440,6 +441,8 @@ def run_rules(rules, repos, repo_paths, default_repo):
                 continue
             for rel, full in walk_files(root):
                 if not any(fnmatch.fnmatchcase(rel, g) for g in as_list(rule.get("文件", "**"))):
+                    continue
+                if any(fnmatch.fnmatchcase(rel, g) for g in excludes):
                     continue
                 try:
                     lines = read_text(full).splitlines()
